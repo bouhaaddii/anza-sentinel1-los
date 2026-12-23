@@ -17,3 +17,6 @@ The script writes seven tables and six figures (4–9) under outputs. It tests t
 * spatial_timeseries_summary.csv — acquisition dates and regional LOS displacement percentiles (mm) for the regional sample. Reference date 2022-01-04.
 
 This release starts with derived tables. Raw survey records, full radar arrays, local paths and credentials are excluded. Figures 1–3 require the original spatial inputs. Cite the exact commit. No reuse licence has been assigned yet.
+
+## Terrain analysis
+See [Morphometry and radar coverage](morphology/README.md) for the derived 10 m terrain grids, scripts, seven result tables, maps and figures 10–12.
