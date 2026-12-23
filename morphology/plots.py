@@ -47,6 +47,7 @@ def render(out,t,s,m,bins):
         ax.text(436.14,3368.42,'200 m',ha='center',fontsize=8)
         fig.colorbar(im,ax=ax,orientation='horizontal',pad=.09,shrink=.92,label=label,extend='max' if t[field].max()>hi else 'neither')
     axes[0].set_ylabel('Northing (km)  ·  UTM 29N')
+    fig.get_layout_engine().set(rect=(0,0,1,0.945))
     save(fig,'Fig10')
     fig,axs=plt.subplots(2,2,figsize=(8.2,6.4),layout='constrained')
     for ax in axs.flat:grid(ax)
