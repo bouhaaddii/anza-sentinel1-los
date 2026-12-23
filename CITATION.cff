@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the exact commit used for your analysis."
+title: "Spatial sensitivity of ascending Sentinel-1 line-of-sight velocities at Anza, Morocco"
+authors:
+  - family-names: Bouhadi
+    given-names: Amine
+repository-code: "https://github.com/bouhaaddii/anza-sentinel1-los"

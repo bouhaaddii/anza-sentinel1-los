@@ -1,0 +1,6 @@
+outputs/
+*.h5
+*.zip
+.env*
+.venv/
+__pycache__/
